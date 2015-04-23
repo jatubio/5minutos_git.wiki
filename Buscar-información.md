@@ -1,13 +1,13 @@
 ###Commits perdidos
 
-Mostrar los commits que están perdidos:
-	fsck --full
+Mostrar los commits que están perdidos:  
+	fsck --full  
 	
-Mostrar los commits que son 'unreachables':
-	fsck --unreachable
+Mostrar los commits que son 'unreachables':  
+	fsck --unreachable  
 
-Mostrar los commits que que ya no están enlazados por ninguna rama ni etiqueta. (Incluyendo antiguos **stash**):
-	git fsck --no-reflog | awk '/dangling commit/ {print $3}'
+Mostrar los commits que que ya no están enlazados por ninguna rama ni etiqueta. (Incluyendo antiguos **stash**):  
+	git fsck --no-reflog | awk '/dangling commit/ {print $3}'  
 	
 >**Para verlo en un programa visual:**  
 > ` gitk --all $( git fsck --no-reflog | awk '/dangling commit/ {print $3}' )`  
@@ -24,10 +24,10 @@ Mostrar los commits que que ya no están enlazados por ninguna rama ni etiqueta.
 Mostrar todos los commits en el stash:  
 	git rev-list -g stash
 	
-Ver todos los ficheros 'untracked' del stash:
-	git rev-list -g stash | git rev-list --stdin --max-parents=0 | xargs git show --stat
+Ver todos los ficheros 'untracked' del stash:  
+	git rev-list -g stash | git rev-list --stdin --max-parents=0 | xargs git show --stat 
 	
-Ver el contenido de los ficheros 'untracked' del stash:
+Ver el contenido de los ficheros 'untracked' del stash:  
 	git rev-list -g stash | git rev-list --stdin --max-parents=0 | xargs git show
 
 Buscar un fichero concreto:  
