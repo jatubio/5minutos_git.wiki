@@ -15,7 +15,7 @@ Mostrar los commits que que ya no están enlazados por ninguna rama ni etiqueta.
 >**O en formato gráfico básico:**  
 > ` git log --graph --oneline --decorate --all $( git fsck --no-reflog | awk '/dangling commit/ {print $3}' )`
 >
->**Esta variación, excluye el HEAD, con lo que no se ven los commits que están enlazados por él:
+>**Esta variación, excluye el HEAD, con lo que no se ven los commits que están enlazados por él:  
 > `gitk --all $(git rev-parse $(git fsck --no-reflog | grep "dangling commit" | cut -f 3 -d ' ') --not HEAD)`  
 
 
