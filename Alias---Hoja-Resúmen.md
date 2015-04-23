@@ -1,7 +1,6 @@
-Git_5m_Alias_Sheet
-
 ###Resúmen de alias útiles en git
-[Crear los alias](#crear-los-alias)  [Crear los alias en el fichero gitconfig](#crear-los-alias-en-el-fichero-gitconfig)
+[(Crear los alias)](#crear-los-alias)    
+[(Crear los alias en el fichero gitconfig)](#crear-los-alias-en-el-fichero-gitconfig)   
 
 ####Comandos
 
