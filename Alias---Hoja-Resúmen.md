@@ -5,7 +5,7 @@
 
 **git alias** | Muestra los alias.  
 **git lost** | Muestra todos los objetos que se han 'perdido'.  
-**git broken**			Muestra todos los objetos que se han 'soltado' y no son alcanzables.  
+**git broken**................Muestra todos los objetos que se han 'soltado' y no son alcanzables.  
 **git last**				Mostrar el último commit.
 **git lg**					Muestra el log en formato gráfico.
 **git lgc**  				Muestra el log en formato gráfico con colores.
